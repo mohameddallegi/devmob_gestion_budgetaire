@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide Category;
+import 'package:flutter/material.dart';
 
 import '../../models/tx_type.dart';
 import '../../services/chart_service.dart';

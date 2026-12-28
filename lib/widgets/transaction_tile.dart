@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide Category;
+import 'package:flutter/material.dart';
 
 import '../models/category.dart';
 import '../models/transaction.dart';
