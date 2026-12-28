@@ -56,7 +56,7 @@ class _BudgetGoalPageState extends State<BudgetGoalPage> {
                 : ListView.separated(
                     padding: const EdgeInsets.fromLTRB(20, 8, 20, 8),
                     itemCount: goals.length,
-                    separatorBuilder: (_, __) => const SizedBox(height: 12),
+                    separatorBuilder: (_, _) => const SizedBox(height: 12),
                     itemBuilder: (context, i) => _GoalCard(
                       progress: goals[i],
                       name: budget.categoryById(goals[i].goal.categoryId)?.name ??
