@@ -153,6 +153,10 @@ The release APK is written to `build/app/outputs/flutter-apk/app-release.apk`.
 
 Possible improvements: Firebase sync, editing and deleting categories, budget alerts as notifications, and French and Arabic translations.
 
+## Demo and design
+
+- **Android APK:** download `app-release.apk` from the [latest release](https://github.com/mohameddallegi/devmob_gestion_budgetaire/releases/latest).
+- **Figma mockup (17 screens):** [open in Figma](https://www.figma.com/design/ozXJ3fo9VxqKppdA8D8FrY/projetflutter)
 ## Author
 
 [@mohameddallegi](https://github.com/mohameddallegi)
